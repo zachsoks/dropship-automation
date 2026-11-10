@@ -1,0 +1,15 @@
+{
+  "product": {
+    "title": "Test Product",
+    "price": 19.99,
+    "channel": "tiktok",
+    "demandLevel": "HOT",
+    "createdAt": "2025-12-21"
+  },
+  "prefs": {
+    "targetAudience": "college students",
+    "mainGoal": "sales",
+    "vibe": "confident and funny",
+    "platform": "tiktok"
+  }
+}
